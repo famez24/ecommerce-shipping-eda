@@ -1,7 +1,7 @@
 # Indonesia E-Commerce Sales & Shipping Analysis (2023–2025)
 
 <p align="center">
-  <img width="1257" height="637" alt="E-Commerce Sales & Shipping Dashboard" src="https://github.com/user-attachments/assets/5e78d333-c5dd-4b06-80ba-85ba5fef9103" />
+  <img width="957" height="637" alt="E-Commerce Sales & Shipping Dashboard" src="https://github.com/user-attachments/assets/5e78d333-c5dd-4b06-80ba-85ba5fef9103" />
 </p>
 
 ## Project Overview
